@@ -1,20 +1,20 @@
 {
-  "name": "langchain_cohere",
-  "package": "langchain-cohere",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_cohere — مكتبة langchain_cohere للغة APL للغة APL",
-  "description": "مكتبة langchain_cohere للغة APL. كلمات عربية للغة APL تلف حزمة langchain_cohere.",
-  "entry": "langchain_cohere_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-cohere"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_cohere"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_cohere"
+ "name": "langchain_cohere",
+ "package": "langchain-cohere",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_cohere للغة APL",
+ "description": "مكتبة langchain_cohere للغة APL. كلمات عربية للغة APL تلف حزمة langchain_cohere.",
+ "entry": "langchain_cohere_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-cohere"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_cohere"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_cohere"
 }
