@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة langchain_cohere للغة APL
 
 مكتبة langchain_cohere للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_cohere`.
